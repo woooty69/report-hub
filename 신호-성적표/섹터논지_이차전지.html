@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr"><head><script src="/report-hub/static/gate.js"></script><title>섹터 논지 — 이차전지</title><meta charset="utf-8"/><link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com"/><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto Sans KR:wght@400;700&amp;family=Noto Sans KR:ital,wght@0,400;0,600;1,400;1,600&amp;family=IBM Plex Mono:wght@400;600&amp;display=swap"/><link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin="anonymous"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="og:site_name" content="📚 리포트 허브"/><meta property="og:title" content="섹터 논지 — 이차전지"/><meta property="og:type" content="website"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="섹터 논지 — 이차전지"/><meta name="twitter:description" content="섹터 논지 — 이차전지 논지는 Claude 가 매주(2026-12-26 작성) 리포트·기사·수치로 다시 쓰고, 점검표는 매일 갱신(2026-12-24). ← 섹터 논지 판 · 투자 권유 아님."/><meta property="og:description" content="섹터 논지 — 이차전지 논지는 Claude 가 매주(2026-12-26 작성) 리포트·기사·수치로 다시 쓰고, 점검표는 매일 갱신(2026-12-24). ← 섹터 논지 판 · 투자 권유 아님."/><meta property="og:image:alt" content="섹터 논지 — 이차전지 논지는 Claude 가 매주(2026-12-26 작성) 리포트·기사·수치로 다시 쓰고, 점검표는 매일 갱신(2026-12-24). ← 섹터 논지 판 · 투자 권유 아님."/><meta property="twitter:domain" content="woooty69.github.io/report-hub"/><meta property="og:url" content="https://woooty69.github.io/report-hub/신호-성적표/섹터논지_이차전지"/><meta property="twitter:url" content="https://woooty69.github.io/report-hub/신호-성적표/섹터논지_이차전지"/><link rel="icon" href="../static/icon.png"/><script src="../static/pdf-fallback.js" defer></script><meta name="description" content="섹터 논지 — 이차전지 논지는 Claude 가 매주(2026-12-26 작성) 리포트·기사·수치로 다시 쓰고, 점검표는 매일 갱신(2026-12-24). ← 섹터 논지 판 · 투자 권유 아님."/><meta name="generator" content="Quartz"/><link href="../index.css" rel="stylesheet" type="text/css" spa-preserve/><style>.expand-button {
+  position: absolute;
+  display: flex;
+  float: right;
+  padding: 0.4rem;
+  margin: 0.3rem;
+  right: 0;
+  color: var(--gray);
+  border-color: var(--dark);
+  background-color: var(--light);
+  border: 1px solid;
+  border-radius: 5px;
+  opacity: 0;
+  transition: 0.2s;
+}
+.expand-button > svg {
+  fill: var(--light);
+  filter: contrast(0.3);
+}
+.expand-button:hover {
+  cursor: pointer;
+  border-color: var(--secondary);
+}
+.expand-button:focus {
+  outline: 0;
+}
+
+pre:hover > .expand-button {
+  opacity: 1;
+  transition: 0.2s;
+}
+
+#mermaid-container {
+  position: fixed;
+  contain: layout;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  display: none;
+  backdrop-filter: blur(4px);
+  background: rgba(0, 0, 0, 0.5);
+}
+#mermaid-container.active {
+  display: inline-block;
+}
+#mermaid-container > #mermaid-space {
+  border: 1px solid var(--lightgray);
+  background-color: var(--light);
+  border-radius: 5px;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  height: 80vh;
+  width: 80vw;
+  overflow: hidden;
+}
+#mermaid-container > #mermaid-space > .mermaid-content {
+  padding: 2rem;
+  position: relative;
+  transform-origin: 0 0;
+  transition: transform 0.1s ease;
+  overflow: visible;
+  min-height: 200px;
+  min-width: 200px;
+}
+#mermaid-container > #mermaid-space > .mermaid-content pre {
+  margin: 0;
+  border: none;
+}
+#mermaid-container > #mermaid-space > .mermaid-content svg {
+  max-width: none;
+  height: auto;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  gap: 8px;
+  padding: 8px;
+  background: var(--light);
+  border: 1px solid var(--lightgray);
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  z-index: 2;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 1px solid var(--lightgray);
+  background: var(--light);
+  color: var(--dark);
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  font-family: var(--bodyFont);
+  transition: all 0.2s ease;
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:hover {
+  background: var(--lightgray);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:active {
+  transform: translateY(1px);
+}
+#mermaid-container > #mermaid-space > .mermaid-controls .mermaid-control-button:nth-child(2) {
+  width: auto;
+  padding: 0 12px;
+  font-size: 14px;
+}
+/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VSb290IjoiRTpcXHJlcG9ydC1odWJcXHF1YXJ0elxcY29tcG9uZW50c1xcc3R5bGVzIiwic291cmNlcyI6WyJtZXJtYWlkLmlubGluZS5zY3NzIl0sIm5hbWVzIjpbXSwibWFwcGluZ3MiOiJBQUFBO0VBQ0U7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7O0FBRUE7RUFDRTtFQUNBOztBQUdGO0VBQ0U7RUFDQTs7QUFHRjtFQUNFOzs7QUFLRjtFQUNFO0VBQ0E7OztBQUlKO0VBQ0U7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFOztBQUdGO0VBQ0U7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7O0FBRUE7RUFDRTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFO0VBQ0E7O0FBR0Y7RUFDRTtFQUNBOztBQUlKO0VBQ0U7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTs7QUFFQTtFQUNFO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7RUFDQTtFQUNBO0VBQ0E7O0FBRUE7RUFDRTs7QUFHRjtFQUNFOztBQUlGO0VBQ0U7RUFDQTtFQUNBIiwic291cmNlc0NvbnRlbnQiOlsiLmV4cGFuZC1idXR0b24ge1xuICBwb3NpdGlvbjogYWJzb2x1dGU7XG4gIGRpc3BsYXk6IGZsZXg7XG4gIGZsb2F0OiByaWdodDtcbiAgcGFkZGluZzogMC40cmVtO1xuICBtYXJnaW46IDAuM3JlbTtcbiAgcmlnaHQ6IDA7IC8vIE5PVEU6IHJpZ2h0IHdpbGwgYmUgc2V0IGluIG1lcm1haWQuaW5saW5lLnRzXG4gIGNvbG9yOiB2YXIoLS1ncmF5KTtcbiAgYm9yZGVyLWNvbG9yOiB2YXIoLS1kYXJrKTtcbiAgYmFja2dyb3VuZC1jb2xvcjogdmFyKC0tbGlnaHQpO1xuICBib3JkZXI6IDFweCBzb2xpZDtcbiAgYm9yZGVyLXJhZGl1czogNXB4O1xuICBvcGFjaXR5OiAwO1xuICB0cmFuc2l0aW9uOiAwLjJzO1xuXG4gICYgPiBzdmcge1xuICAgIGZpbGw6IHZhcigtLWxpZ2h0KTtcbiAgICBmaWx0ZXI6IGNvbnRyYXN0KDAuMyk7XG4gIH1cblxuICAmOmhvdmVyIHtcbiAgICBjdXJzb3I6IHBvaW50ZXI7XG4gICAgYm9yZGVyLWNvbG9yOiB2YXIoLS1zZWNvbmRhcnkpO1xuICB9XG5cbiAgJjpmb2N1cyB7XG4gICAgb3V0bGluZTogMDtcbiAgfVxufVxuXG5wcmUge1xuICAmOmhvdmVyID4gLmV4cGFuZC1idXR0b24ge1xuICAgIG9wYWNpdHk6IDE7XG4gICAgdHJhbnNpdGlvbjogMC4ycztcbiAgfVxufVxuXG4jbWVybWFpZC1jb250YWluZXIge1xuICBwb3NpdGlvbjogZml4ZWQ7XG4gIGNvbnRhaW46IGxheW91dDtcbiAgei1pbmRleDogOTk5O1xuICBsZWZ0OiAwO1xuICB0b3A6IDA7XG4gIHdpZHRoOiAxMDB2dztcbiAgaGVpZ2h0OiAxMDB2aDtcbiAgb3ZlcmZsb3c6IGhpZGRlbjtcbiAgZGlzcGxheTogbm9uZTtcbiAgYmFja2Ryb3AtZmlsdGVyOiBibHVyKDRweCk7XG4gIGJhY2tncm91bmQ6IHJnYmEoMCwgMCwgMCwgMC41KTtcblxuICAmLmFjdGl2ZSB7XG4gICAgZGlzcGxheTogaW5saW5lLWJsb2NrO1xuICB9XG5cbiAgJiA+ICNtZXJtYWlkLXNwYWNlIHtcbiAgICBib3JkZXI6IDFweCBzb2xpZCB2YXIoLS1saWdodGdyYXkpO1xuICAgIGJhY2tncm91bmQtY29sb3I6IHZhcigtLWxpZ2h0KTtcbiAgICBib3JkZXItcmFkaXVzOiA1cHg7XG4gICAgcG9zaXRpb246IGZpeGVkO1xuICAgIHRvcDogNTAlO1xuICAgIGxlZnQ6IDUwJTtcbiAgICB0cmFuc2Zvcm06IHRyYW5zbGF0ZSgtNTAlLCAtNTAlKTtcbiAgICBoZWlnaHQ6IDgwdmg7XG4gICAgd2lkdGg6IDgwdnc7XG4gICAgb3ZlcmZsb3c6IGhpZGRlbjtcblxuICAgICYgPiAubWVybWFpZC1jb250ZW50IHtcbiAgICAgIHBhZGRpbmc6IDJyZW07XG4gICAgICBwb3NpdGlvbjogcmVsYXRpdmU7XG4gICAgICB0cmFuc2Zvcm0tb3JpZ2luOiAwIDA7XG4gICAgICB0cmFuc2l0aW9uOiB0cmFuc2Zvcm0gMC4xcyBlYXNlO1xuICAgICAgb3ZlcmZsb3c6IHZpc2libGU7XG4gICAgICBtaW4taGVpZ2h0OiAyMDBweDtcbiAgICAgIG1pbi13aWR0aDogMjAwcHg7XG5cbiAgICAgIHByZSB7XG4gICAgICAgIG1hcmdpbjogMDtcbiAgICAgICAgYm9yZGVyOiBub25lO1xuICAgICAgfVxuXG4gICAgICBzdmcge1xuICAgICAgICBtYXgtd2lkdGg6IG5vbmU7XG4gICAgICAgIGhlaWdodDogYXV0bztcbiAgICAgIH1cbiAgICB9XG5cbiAgICAmID4gLm1lcm1haWQtY29udHJvbHMge1xuICAgICAgcG9zaXRpb246IGFic29sdXRlO1xuICAgICAgYm90dG9tOiAyMHB4O1xuICAgICAgcmlnaHQ6IDIwcHg7XG4gICAgICBkaXNwbGF5OiBmbGV4O1xuICAgICAgZ2FwOiA4cHg7XG4gICAgICBwYWRkaW5nOiA4cHg7XG4gICAgICBiYWNrZ3JvdW5kOiB2YXIoLS1saWdodCk7XG4gICAgICBib3JkZXI6IDFweCBzb2xpZCB2YXIoLS1saWdodGdyYXkpO1xuICAgICAgYm9yZGVyLXJhZGl1czogNnB4O1xuICAgICAgYm94LXNoYWRvdzogMCAycHggNHB4IHJnYmEoMCwgMCwgMCwgMC4xKTtcbiAgICAgIHotaW5kZXg6IDI7XG5cbiAgICAgIC5tZXJtYWlkLWNvbnRyb2wtYnV0dG9uIHtcbiAgICAgICAgZGlzcGxheTogZmxleDtcbiAgICAgICAgYWxpZ24taXRlbXM6IGNlbnRlcjtcbiAgICAgICAganVzdGlmeS1jb250ZW50OiBjZW50ZXI7XG4gICAgICAgIHdpZHRoOiAzMnB4O1xuICAgICAgICBoZWlnaHQ6IDMycHg7XG4gICAgICAgIHBhZGRpbmc6IDA7XG4gICAgICAgIGJvcmRlcjogMXB4IHNvbGlkIHZhcigtLWxpZ2h0Z3JheSk7XG4gICAgICAgIGJhY2tncm91bmQ6IHZhcigtLWxpZ2h0KTtcbiAgICAgICAgY29sb3I6IHZhcigtLWRhcmspO1xuICAgICAgICBib3JkZXItcmFkaXVzOiA0cHg7XG4gICAgICAgIGN1cnNvcjogcG9pbnRlcjtcbiAgICAgICAgZm9udC1zaXplOiAxNnB4O1xuICAgICAgICBmb250LWZhbWlseTogdmFyKC0tYm9keUZvbnQpO1xuICAgICAgICB0cmFuc2l0aW9uOiBhbGwgMC4ycyBlYXNlO1xuXG4gICAgICAgICY6aG92ZXIge1xuICAgICAgICAgIGJhY2tncm91bmQ6IHZhcigtLWxpZ2h0Z3JheSk7XG4gICAgICAgIH1cblxuICAgICAgICAmOmFjdGl2ZSB7XG4gICAgICAgICAgdHJhbnNmb3JtOiB0cmFuc2xhdGVZKDFweCk7XG4gICAgICAgIH1cblxuICAgICAgICAvLyBTdHlsZSB0aGUgcmVzZXQgYnV0dG9uIGRpZmZlcmVudGx5XG4gICAgICAgICY6bnRoLWNoaWxkKDIpIHtcbiAgICAgICAgICB3aWR0aDogYXV0bztcbiAgICAgICAgICBwYWRkaW5nOiAwIDEycHg7XG4gICAgICAgICAgZm9udC1zaXplOiAxNHB4O1xuICAgICAgICB9XG4gICAgICB9XG4gICAgfVxuICB9XG59XG4iXX0= */</style><link href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" rel="stylesheet" type="text/css" spa-preserve/><script src="../prescript.js" type="application/javascript" spa-preserve></script><script type="application/javascript" spa-preserve>const fetchData = fetch("../static/contentIndex.json").then(data => data.json())</script><link rel="alternate" type="application/rss+xml" title="RSS Feed" href="https://woooty69.github.io/report-hub/index.xml"/><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/><meta property="og:image" content="https://woooty69.github.io/report-hub/신호-성적표/섹터논지_이차전지-og-image.webp"/><meta property="og:image:url" content="https://woooty69.github.io/report-hub/신호-성적표/섹터논지_이차전지-og-image.webp"/><meta name="twitter:image" content="https://woooty69.github.io/report-hub/신호-성적표/섹터논지_이차전지-og-image.webp"/><meta property="og:image:type" content="image/.webp"/></head><body data-slug="신호-성적표/섹터논지_이차전지"><div id="quartz-root" class="page"><div id="quartz-body"><div class="left sidebar"><h2 class="page-title"><a href="..">📚 리포트 허브</a></h2><div class="spacer mobile-only"></div><div class="flex-component" style="flex-direction: row; flex-wrap: nowrap; gap: 1rem;"><div style="flex-grow: 1; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><div class="search"><button class="search-button"><svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 19.9 19.7"><title>Search</title><g class="search-path" fill="none"><path stroke-linecap="square" d="M18.5 18.3l-5.4-5.4"></path><circle cx="8" cy="8" r="7"></circle></g></svg><p>검색</p></button><div class="search-container"><div class="search-space"><input autocomplete="off" class="search-bar" name="search" type="text" aria-label="검색어를 입력하세요" placeholder="검색어를 입력하세요"/><div class="search-layout" data-preview="true"></div></div></div></div></div><div style="flex-grow: 0; flex-shrink: 1; flex-basis: auto; order: 0; align-self: center; justify-self: center;"><button class="darkmode"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="dayIcon" x="0px" y="0px" viewBox="0 0 35 35" style="enable-background:new 0 0 35 35" xml:space="preserve" aria-label="다크 모드"><title>다크 모드</title><path d="M6,17.5C6,16.672,5.328,16,4.5,16h-3C0.672,16,0,16.672,0,17.5    S0.672,19,1.5,19h3C5.328,19,6,18.328,6,17.5z M7.5,26c-0.414,0-0.789,0.168-1.061,0.439l-2,2C4.168,28.711,4,29.086,4,29.5    C4,30.328,4.671,31,5.5,31c0.414,0,0.789-0.168,1.06-0.44l2-2C8.832,28.289,9,27.914,9,27.5C9,26.672,8.329,26,7.5,26z M17.5,6    C18.329,6,19,5.328,19,4.5v-3C19,0.672,18.329,0,17.5,0S16,0.672,16,1.5v3C16,5.328,16.671,6,17.5,6z M27.5,9    c0.414,0,0.789-0.168,1.06-0.439l2-2C30.832,6.289,31,5.914,31,5.5C31,4.672,30.329,4,29.5,4c-0.414,0-0.789,0.168-1.061,0.44    l-2,2C26.168,6.711,26,7.086,26,7.5C26,8.328,26.671,9,27.5,9z M6.439,8.561C6.711,8.832,7.086,9,7.5,9C8.328,9,9,8.328,9,7.5    c0-0.414-0.168-0.789-0.439-1.061l-2-2C6.289,4.168,5.914,4,5.5,4C4.672,4,4,4.672,4,5.5c0,0.414,0.168,0.789,0.439,1.06    L6.439,8.561z M33.5,16h-3c-0.828,0-1.5,0.672-1.5,1.5s0.672,1.5,1.5,1.5h3c0.828,0,1.5-0.672,1.5-1.5S34.328,16,33.5,16z     M28.561,26.439C28.289,26.168,27.914,26,27.5,26c-0.828,0-1.5,0.672-1.5,1.5c0,0.414,0.168,0.789,0.439,1.06l2,2    C28.711,30.832,29.086,31,29.5,31c0.828,0,1.5-0.672,1.5-1.5c0-0.414-0.168-0.789-0.439-1.061L28.561,26.439z M17.5,29    c-0.829,0-1.5,0.672-1.5,1.5v3c0,0.828,0.671,1.5,1.5,1.5s1.5-0.672,1.5-1.5v-3C19,29.672,18.329,29,17.5,29z M17.5,7    C11.71,7,7,11.71,7,17.5S11.71,28,17.5,28S28,23.29,28,17.5S23.29,7,17.5,7z M17.5,25c-4.136,0-7.5-3.364-7.5-7.5    c0-4.136,3.364-7.5,7.5-7.5c4.136,0,7.5,3.364,7.5,7.5C25,21.636,21.636,25,17.5,25z"></path></svg><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" class="nightIcon" x="0px" y="0px" viewBox="0 0 100 100" style="enable-background:new 0 0 100 100" xml:space="preserve" aria-label="라이트 모드"><title>라이트 모드</title><path d="M96.76,66.458c-0.853-0.852-2.15-1.064-3.23-0.534c-6.063,2.991-12.858,4.571-19.655,4.571  C62.022,70.495,50.88,65.88,42.5,57.5C29.043,44.043,25.658,23.536,34.076,6.47c0.532-1.08,0.318-2.379-0.534-3.23  c-0.851-0.852-2.15-1.064-3.23-0.534c-4.918,2.427-9.375,5.619-13.246,9.491c-9.447,9.447-14.65,22.008-14.65,35.369  c0,13.36,5.203,25.921,14.65,35.368s22.008,14.65,35.368,14.65c13.361,0,25.921-5.203,35.369-14.65  c3.872-3.871,7.064-8.328,9.491-13.246C97.826,68.608,97.611,67.309,96.76,66.458z"></path></svg></button></div></div><div class="explorer" data-behavior="link" data-collapsed="collapsed" data-savestate="true" data-data-fns="{&quot;order&quot;:[&quot;filter&quot;,&quot;map&quot;,&quot;sort&quot;],&quot;sortFn&quot;:&quot;(a,b)=>{let folderOrder={dailymarketreport:0,\&quot;\\uD55C\\uAD6D\\uC2DC\\uC7A5-\\uB9AC\\uD3EC\\uD2B8\&quot;:.5,\&quot;youtube-\\uC694\\uC57D\&quot;:1,\&quot;\\uC720\\uD29C\\uBE0C-\\uD22C\\uC790\\uB178\\uD2B8\&quot;:1.2,\&quot;\\uD22C\\uC790\\uAE30\\uBC95-\\uC694\\uC57D\&quot;:1.5,\&quot;\\uC99D\\uAD8C\\uC0AC-\\uB9AC\\uD3EC\\uD2B8-\\uC694\\uC57D\&quot;:2,\&quot;d\\uB7A8-\\uAC00\\uACA9-\\uB9AC\\uD3EC\\uD2B8\&quot;:3,\&quot;\\uC9C0\\uC815\\uD559-\\uB9AC\\uD3EC\\uD2B8\&quot;:3.5,\&quot;\\uC99D\\uAD8C\\uC0AC\\uB9AC\\uD3EC\\uD2B8-\\uAC80\\uC0C9\&quot;:4,\&quot;\\uC9C0\\uC218-\\uACC4\\uC808\\uC131\&quot;:5,\&quot;\\uC2E0\\uADDC\\uC0C1\\uC7A5-\\uC624\\uBC84\\uD589\&quot;:5.5,\&quot;\\uAD00\\uC138\\uCCAD-\\uC218\\uCD9C\\uC785\&quot;:5.7,\&quot;\\uC815\\uCC45-\\uCD94\\uC801\&quot;:5.8,\&quot;\\uBAA9\\uD45C\\uAC00-\\uAD34\\uB9AC\&quot;:5.85,\&quot;\\uC2E0\\uD638-\\uC131\\uC801\\uD45C\&quot;:5.9,\&quot;\\uAC1C\\uC778-\\uD22C\\uC790-\\uAE30\\uB85D\&quot;:5.95};if(a.isFolder&amp;&amp;b.isFolder){let d=(folderOrder[a.slugSegment??\&quot;\&quot;]??99)-(folderOrder[b.slugSegment??\&quot;\&quot;]??99);return d!==0?d:a.displayName.localeCompare(b.displayName)}return!a.isFolder&amp;&amp;!b.isFolder?(b.slugSegment??\&quot;\&quot;).localeCompare(a.slugSegment??\&quot;\&quot;,void 0,{numeric:!0}):a.isFolder?-1:1}&quot;,&quot;filterFn&quot;:&quot;node=>node.slugSegment!==\&quot;tags\&quot;&quot;,&quot;mapFn&quot;:&quot;node=>node&quot;}"><button type="button" class="explorer-toggle mobile-explorer hide-until-loaded" data-mobile="true" aria-controls="explorer-1734"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide-menu"><line x1="4" x2="20" y1="12" y2="12"></line><line x1="4" x2="20" y1="6" y2="6"></line><line x1="4" x2="20" y1="18" y2="18"></line></svg></button><button type="button" class="title-button explorer-toggle desktop-explorer" data-mobile="false" aria-expanded="true"><h2>탐색기</h2><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><div id="explorer-1734" class="explorer-content" aria-expanded="false" role="group"><ul class="explorer-ul overflow" id="list-0"><li class="overflow-end"></li></ul></div><template id="template-file"><li><a href="#"></a></li></template><template id="template-folder"><li><div class="folder-container"><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="5 8 14 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="folder-icon"><polyline points="6 9 12 15 18 9"></polyline></svg><div><button class="folder-button"><span class="folder-title"></span></button></div></div><div class="folder-outer"><ul class="content"></ul></div></li></template></div></div><div class="center"><div class="page-header"><div class="popover-hint"><nav class="breadcrumb-container" aria-label="breadcrumbs"><div class="breadcrumb-element"><a href="../">Home</a><p> ❯ </p></div><div class="breadcrumb-element"><a href="../신호-성적표/">신호 성적표</a><p> ❯ </p></div><div class="breadcrumb-element"><a href>섹터 논지 — 이차전지</a></div></nav><h1 class="article-title">섹터 논지 — 이차전지</h1><p show-comma="true" class="content-meta"><time datetime="2026-12-25T15:00:00.000Z">26.12.26.00</time><span>18 min read</span></p></div></div><article class="popover-hint"><h1 id="섹터-논지--이차전지">섹터 논지 — 이차전지<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#섹터-논지--이차전지" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h1>
+<blockquote>
+<p>논지는 Claude 가 매주(2026-12-26 작성) 리포트·기사·수치로 다시 쓰고, 점검표는 매일 갱신(2026-12-24). <a href="../신호-성적표/섹터_논지_판" class="internal alias" data-slug="신호-성적표/섹터_논지_판">← 섹터 논지 판</a> · 투자 권유 아님.</p>
+</blockquote>
+<h2 id="한-줄-논지">한 줄 논지<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#한-줄-논지" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<p>20일 코스피 대비 수익률이 +12.2%에서 -2.3%로 뒤집혀 지난주 반등이 사라졌다. 추정치 수정 폭은 -0.07에서 -0.14로 더 나빠졌고, 30일 목표가 상향 비율은 0.0%(11건)다. 상승 점검은 3/5로 늘었지만 이익 전망이 따라오지 않았다. 미국 ESS 수요 기대와 이차전지 재무 부담이 같은 무게로 맞선다.</p>
+<p><strong>지난주 대비 바뀐 점</strong>: (1) 20일 코스피 대비 +12.2%에서 -2.3%로 바뀌었다. 3개월 전 대비는 -6.3%에서 -9.2%, 200일선 대비는 -11.8%에서 -15.7%, 52주 고점 대비는 -40.6%에서 -43.4%로 내려갔다. (2) 추정치 수정 폭은 -0.07에서 -0.14로, 4주 변화는 +0.31에서 +0.24로 나빠졌다. 30일 목표가 상향 비율은 +4.5%(22건)에서 0.0%(11건)로 줄었다. (3) 상승 점검은 2/5에서 3/5(U3,U4,U5)로 늘었고 하락 점검은 2/7(P1,P2)로 같다. 이 구간에서 수익률은 약한데 점검표는 개선되는 모순이 생겼다. (4) 유튜브 주장은 190건(상승 156·하락 16)에서 152건(상승 124·하락 19)으로 줄었지만 상승 쏠림은 그대로다. (5) 새 재료가 나왔다. 하락 쪽은 LS의 순부채비율 보고서 [R4], 전고체 점유율 0.2% 전망 [R2], EU 이사회의 한국산 부품 제외안 [R7]이다. 상승 쪽은 미국 BESS·전기차 회복 전망 [R9], 포스코퓨처엠 LFP 양극재 출하 [N29][N30], 리튬 반등 [R5]이다. 확률은 50에서 45로 내렸다.</p>
+<p><strong>3개월 코스피 대비 우위 확률 45%</strong> — 기준율 50에서 출발했다. 올린 근거는 상승 점검 3/5, 미국 BESS·LFP 수주 소식, 리튬 반등이다. 내린 근거는 20일 상대수익률 -2.3%로의 반전, 추정치 수정 폭 -0.14, 목표가 상향 0.0%(11건), 하락 점검 2/7 유지, 재무 부담 보고서 [R4]다. 주가 선행과 이익 후행이라는 점은 지난주와 같다. 오히려 주가 선행분이 사라졌고 이익 상향은 확인되지 않았다. 상승·하락 증거가 비슷해 -5%p만 움직였고, 지난주 대비 ±15%p 한도 안이다.</p>
+<p><strong>단계(Claude)</strong>: 바닥 — 규칙 단계는 ‘바닥 모색’이고 52주 고점 대비 -43.4%, 200일선 대비 -15.7%로 저점권에 있어 ‘바닥’으로 둔다. 다만 상승 점검 3/5에 비해 수익률(20일 상대 -2.3%)과 이익 전망(-0.14)이 확인해 주지 않는다. 그래서 ‘초입’으로 올리지 않고, 바닥 확인 전 단계로 본다.</p>
+<h2 id="상승-논지">상승 논지<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#상승-논지" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li>미국 BESS 성장과 전기차 회복이 2027년 K배터리 물량으로 이어질 수 있다. — [R9] 미국 전기차 판매는 2026년 118만대에서 2027년 139만대(+18%)로, 미국 BESS 시장은 2025년 51GWh에서 2026년 67GWh, 2027년 85GWh로 커질 전망이다. 미국 리튬 배터리 시장은 2027년 193GWh로 +22%다. 301조 관세와 FEOC 규제로 중국 업체가 미국 BESS에서 불리하다는 해석도 있다. [N14] K배터리 3사 ESS 수주가 연말까지 순항한다는 기사다(채점 +1·크기 2). [R8] SK온은 네오볼타와 9GWh 배터리팩 계약을 추가해 협력 규모가 18GWh가 됐다. 같은 주 Fluence +31.1%, LG에너지솔루션 +6.8%였다. 한계: [R9]는 증권사 전망이다. 같은 자료에서 2026년 미국 전기차용 배터리는 -20%이고 K배터리 점유율은 50%에서 30% 중반으로 떨어진다. 수주가 이익으로 이어진다는 수치는 자료에 없다.</li>
+<li>전기차 라인을 ESS·LFP로 돌리는 전환이 가시화되며 소재·장비 쪽 실적 기대를 만든다. — [N29][N30] 포스코퓨처엠이 국내 첫 LFP 양극재를 출하했고 배터리 3사에 공급한다(채점 +1·크기 3). [N45] 엠플러스는 전기차 생산라인을 ESS로 바꾸는 100억원 규모 설비 전환을 수주했다(+1·크기 2). [R7] 삼성SDI는 미국에서 전기차 LFP 배터리를 만들기로 했고 시너지셀즈 생산 장비 입찰도 추진한다. [Y1] 유튜브에서는 삼성SDI의 ESS 라인 전환과 LFP 셀 생산으로 실적이 개선된다는 주장이 나온다. 한계: [N29]～[N30]은 같은 출하 건을 여러 매체가 쓴 것이다. 출하 물량과 매출 규모는 자료에 없다. [R4]는 글로벌 LFP 초과공급으로 상위 업체도 출혈 경쟁이라고 본다. [N22] DB증권은 삼성SDI ESS 수주는 늘었지만 전기차 배터리가 부진해 목표가를 낮췄다.</li>
+<li>리튬 가격이 바닥을 다지고 유럽 전기차 수요가 강해 원료와 수요 양쪽에서 악재가 줄고 있다. — [R5] 탄산리튬 현물은 5/13 고점 200,560위안/톤에서 11/27 저점 84,350위안/톤으로 58% 떨어진 뒤 12/21 91,112위안/톤(저점 대비 +8%)이다. 한화는 2027년 과잉 규모를 수요의 1～3%(3.2만～7.2만톤)로 보고 우려가 과도하다고 판단한다. [R3] 12/23 배터리급 탄산리튬은 9.3만위안/톤이고, 중국 주간 생산은 -3.8% WoW, 짐바브웨 정광 수출 제한은 2027년 1월 시행 예정이다. [R1] 유럽 11월 BEV는 YoY +61.9%이고 1～11월 누적 점유율은 24.2%다. 한계: [R3] 호주 정부는 2027년 스포듀민 -20.8%, 수산화리튬 -18.8%로 전망을 낮췄다. [R5]도 기관별 2027년 수급 전망이 13.2만톤 부족에서 19.3만톤 과잉까지 갈린다. 리튬 상승은 셀사에는 원가 부담이다. 유럽 BEV 호조가 한국 셀사 물량으로 이어진다는 수치는 자료에 없다.</li>
+</ul>
+<h2 id="하락-논지">하락 논지<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#하락-논지" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li>이차전지는 재무 부담이 가장 빠르게 커진 산업이라 이익이 회복되기 전에 자금 압박이 먼저 올 수 있다. — [R4] 2026년 3분기말 순부채비율은 56.1%로 유틸리티를 제외하면 전 산업 중 가장 높다. 2022년말 대비 +43.4%p로 증가폭도 가장 크다. LS증권은 이차전지 비중축소(Underweight)를 유지한다. LGES는 2026년 이자비용이 영업이익을 웃돌 전망이고, 엘앤에프는 이자비용이 영업이익을 넘는 상황이 이어지며 CB 발행에 따른 희석·오버행이 우려된다. [N15] 2차전지사 파산을 둘러싼 GS건설-PEF 형사 고발전이 터졌다(채점 -1·크기 2). [N32] 배터리 장비기업 해외법인이 회생절차에 들어가 거래가 정지됐다(-1·크기 1). 한계: [R4] 기준 SK이노베이션은 정제마진 덕에 개선됐고 삼성SDI는 셀·양극재 6사 중 재무가 가장 낫다. [N15][N32]는 개별 사건이라 업종 전체로 확대할 근거는 약하다.</li>
+<li>이익 전망이 오르지 않는데 의견만 한쪽으로 쏠려 있다. — [수치] 추정치 수정 폭은 -0.14로 지난주 -0.07보다 나빠졌다. 30일 목표가 상향 비율은 +0.0%(11건)다. 20일 코스피 대비는 -2.3%, 200일선 대비는 -15.7%, 52주 고점 대비는 -43.4%다. 외국인 20일 순매수/시총은 +0.0%, 개인은 -0.1%로 수급 지지도 없다. [Y1] 유튜브 주장 152건 중 상승 124건, 하락 19건이다(약 82% 대 13%). [N19] 배터리 소재주가 또 조정받았고 실적 개선 시점이 불확실하다는 기사다. [N22] DB증권은 삼성SDI 목표가를 낮췄다(-1·크기 3). 한계: 4주 변화 +0.24는 개선 방향이다. 목표가÷주가 1.48은 주가가 내려서 커진 면도 있다. 상승 점검이 3/5로 늘었고 반응 비대칭도 호재 뒤 +0.4%, 악재 뒤 -0.2%로 호재 쪽이다.</li>
+<li>유럽 규제와 미국 안보 조사 같은 정책 변수가 한국 업체에 불리하게 정리될 수 있고, 전고체 기대는 시점이 멀다. — [R7] EU 상임위는 12/14 한국·일본산도 유럽산으로 인정하는 IAA 수정안을 가결했지만, 12/17 EU 이사회 수정안은 한국·일본산 부품을 유럽산 인정에서 제외했다. [N8] 한국 차부품의 유럽산 인정이 안갯속이고 배터리 규제는 더 깐깐해졌다(-1·크기 1). [N5] 유럽이 중국 배터리를 통제하면서 K배터리까지 밀어내는 ‘중국판’ 심화를 우려한다(-1·크기 2). [P4] 미국 232조 배터리 수입 조사의 의견기간이 연장됐다. [P5] 독일은 일부 ESS·태양광 사업자에 송전망 사용료를 부과할 예정이다. [R2] 전고체는 2030년 배터리 시장의 0.2%에 그치고, 황화물계 고체전해질은 Kg당 <span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">416</span><span class="mord hangul_fallback">으로</span><span class="mord mathnormal">L</span><span class="mord mathnormal" style="margin-right:0.13889em;">FP</span><span class="mord hangul_fallback">전해질</span><span class="mopen">(</span></span></span></span>4.2)의 약 100배다. 한계: 상임위와 이사회 안이 갈려 최종 결과는 미정이다. 232조 조사는 중국 업체에 더 불리하다는 해석도 있다([R9]). 독일 부과 대상과 규모는 자료에 없다.</li>
+</ul>
+<p><strong>지금 우세한 쪽에 대한 가장 강한 반론</strong>: 상승 이야기(미국 ESS·LFP 전환)는 이미 유튜브 의견의 약 82%를 차지하는데, 추정치 수정 폭은 -0.14로 악화됐고 목표가 상향도 0.0%(11건)이며 LGES 같은 대형 셀사의 이자비용이 영업이익을 넘는다.</p>
+<h2 id="이-논지가-틀렸다고-볼-조건">이 논지가 틀렸다고 볼 조건<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#이-논지가-틀렸다고-볼-조건" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li>추정치 수정 폭이 -0.14에서 더 나빠지고 4주 변화도 마이너스로 돌아선다</li>
+<li>20일 코스피 대비가 -10% 아래로 내려가거나 52주 고점 대비 -43.4%보다 낮은 신저점이 나온다</li>
+<li>하락 점검이 2/7에서 4/7 이상으로 늘거나 상승 점검이 3/5에서 2/5 이하로 줄어든다</li>
+<li>EU가 한국산 부품을 유럽산 인정에서 제외하는 안으로 최종 확정된다</li>
+<li>셀사나 소재사의 이자비용이 영업이익을 넘는 상황이 4분기 실적에서 확인되고 CB·유상증자 발행이 늘어난다</li>
+</ul>
+<h2 id="확인해-줄-조건">확인해 줄 조건<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#확인해-줄-조건" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li>추정치 수정 폭이 0 이상으로 돌아서고 30일 목표가 상향 비율이 건수와 함께 늘어난다</li>
+<li>20일 코스피 대비가 플러스로 복귀하고 200일선 대비 격차가 -15.7%보다 줄어든다</li>
+<li>미국 ESS 수주나 LFP 양산이 수량·금액 등 숫자로 확인된다</li>
+<li>탄산리튬 현물이 9만위안/톤 위에서 유지되고 2027년 1월 짐바브웨 수출 제한이 예정대로 시행된다</li>
+</ul>
+<h2 id="앞으로-4주-확인할-일">앞으로 4주 확인할 일<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#앞으로-4주-확인할-일" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li>2026-12-31 — K배터리 3사 연말 ESS 수주 공시와 기사 확인 [N14]</li>
+<li>2027-01-01 — 짐바브웨 리튬 정광 수출 금지 시행 여부와 리튬 현물가 반응 [R5][R3]</li>
+<li>미정 — EU 이사회·의회의 IAA(유럽산 인정) 최종안, 한국산 부품 포함 여부 [R7]</li>
+<li>미정 — 미국 232조 배터리 수입 조사 의견기간 종료와 결과 [P4]</li>
+<li>2027-01 초 — 셀사 4분기 잠정실적 발표(날짜 미정)와 이자비용 대비 영업이익 확인 [R4]</li>
+<li>매주 — 추정치 수정 폭, 목표가 상향 비율, 20일 코스피 대비 수치 재점검</li>
+</ul>
+<p>하락 키워드: 순부채, 이자보상, 목표가 하향, 유럽산 제외, 회생절차, 유상증자, 전기차 부진, 공급과잉 · 상승 키워드: ESS 수주, LFP 양산, 미국 BESS, 목표가 상향, 리튬값 반등, 턴어라운드, 실적 개선, 유럽 BEV 성장</p>
+<h2 id="수치-점검표-2026-12-24">수치 점검표 (2026-12-24)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#수치-점검표-2026-12-24" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>항목</th><th>상태</th><th>값</th></tr></thead><tbody><tr><td>P1 가격 규칙</td><td>🔴 켜짐</td><td>52주 고점 대비 -43.4% · 200일선 대비 -15.7%</td></tr><tr><td>P2 호재 무반응</td><td>🔴 켜짐</td><td></td></tr><tr><td>P3 추정치 수정 폭 악화</td><td>–</td><td>수정 폭 -0.14</td></tr><tr><td>P4 목표가 군집</td><td>–</td><td>상향 비율 +0.0% · 목표가÷주가 1.48</td></tr><tr><td>P5 쏠림</td><td>–</td><td>관심 z -0.21 · 개인 20일 -0.1%</td></tr><tr><td>P6 분산</td><td>–</td><td>외국인 20일 +0.0% · 개인 -0.1%</td></tr><tr><td>P7 하락 서사 급증</td><td>–</td><td>하락 키워드 7일 223건</td></tr><tr><td>U1 추세 상승</td><td>–</td><td></td></tr><tr><td>U2 추정치 수정 폭 양·개선</td><td>–</td><td>수정 폭 -0.14</td></tr><tr><td>U3 외국인 20일 순매수·증가</td><td>🟢 켜짐</td><td>외국인 20일 +0.0%</td></tr><tr><td>U4 관심 조용</td><td>🟢 켜짐</td><td>관심 z -0.21</td></tr><tr><td>U5 하락 서사 잦아듦</td><td>–</td><td></td></tr></tbody></table></div>
+<p>규칙 단계 <strong>바닥 모색</strong> · 가격 규칙 발동 — 논지보다 우선(절반 이상 줄이는 약속 점검)</p>
+<h2 id="보조-지표-관찰용--점검표-밖">보조 지표 (관찰용 — 점검표 밖)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#보조-지표-관찰용--점검표-밖" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+<ul>
+<li>반응 비대칭(60일, 호재 663·악재 354건): 호재 뒤 +0.4% · 악재 뒤 -0.2% · 합 +0.2%</li>
+<li>정보 이산성 ID -0.01 (음 = 조금씩 오는 정보 → 추세가 오래감)</li>
+<li>2년 수익 +9.0%</li>
+<li>추정치 수정 폭 4주 변화 +0.24</li>
+</ul>
+<h2 id="최근-13주-주말-기준">최근 13주 (주말 기준)<a role="anchor" aria-hidden="true" tabindex="-1" data-no-popover="true" href="#최근-13주-주말-기준" class="internal"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="table-container"><table><thead><tr><th>주</th><th>지수</th><th>20일 코스피 대비</th><th>하락 점검</th><th>상승 점검</th><th>단계</th></tr></thead><tbody><tr><td>2026-12-25</td><td>120.8</td><td>-2.3%</td><td>2</td><td>2</td><td>바닥 모색</td></tr><tr><td>2026-12-18</td><td>126.8</td><td>+12.2%</td><td>2</td><td>2</td><td>바닥 모색</td></tr><tr><td>2026-12-11</td><td>123.1</td><td>+6.6%</td><td>2</td><td>1</td><td>하락</td></tr><tr><td>2026-12-04</td><td>118.8</td><td>+3.6%</td><td>2</td><td>1</td><td>하락</td></tr><tr><td>2026-11-27</td><td>119.1</td><td>+9.9%</td><td>2</td><td>0</td><td>하락</td></tr><tr><td>2026-11-20</td><td>107.5</td><td>-4.3%</td><td>4</td><td>0</td><td>하락</td></tr><tr><td>2026-11-13</td><td>120.3</td><td>-7.7%</td><td>4</td><td>0</td><td>하락</td></tr><tr><td>2026-11-06</td><td>110.9</td><td>-4.7%</td><td>4</td><td>0</td><td>하락</td></tr><tr><td>2026-10-30</td><td>124.4</td><td>+5.1%</td><td>4</td><td>0</td><td>하락</td></tr><tr><td>2026-10-23</td><td>128.9</td><td>+17.7%</td><td>3</td><td>0</td><td>하락</td></tr><tr><td>2026-10-16</td><td>140.4</td><td>+22.2%</td><td>2</td><td>0</td><td>하락</td></tr><tr><td>2026-10-09</td><td>154.7</td><td>+20.9%</td><td>2</td><td>2</td><td>바닥 모색</td></tr><tr><td>2026-10-02</td><td>149.2</td><td>+7.2%</td><td>2</td><td>2</td><td>바닥 모색</td></tr></tbody></table></div>
+<p>확률 추이(주간): 11-07 42% → 11-14 40% → 11-21 42% → 11-28 48% → 12-06 45% → 12-12 47% → 12-19 50% → 12-26 45%</p>
+<p>바구니: LG에너지솔루션, 삼성SDI, POSCO홀딩스, LG화학, SK이노베이션, 포스코퓨처엠, 에코프로비엠, SKC, 엘앤에프, 이수스페셜티케미컬, 롯데에너지머티리얼즈, 에코프로머티, 한솔케미칼, 대주전자재료, 코스모신소재</p></article><hr/><div class="page-footer"></div></div><div class="right sidebar"><div class="toc desktop-only"><button type="button" class="toc-header" aria-controls="toc-1164" aria-expanded="true"><h3>목차</h3><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="fold"><polyline points="6 9 12 15 18 9"></polyline></svg></button><ul id="list-1" class="toc-content overflow"><li class="depth-0"><a href="#섹터-논지--이차전지" data-for="섹터-논지--이차전지">섹터 논지 — 이차전지</a></li><li class="depth-1"><a href="#한-줄-논지" data-for="한-줄-논지">한 줄 논지</a></li><li class="depth-1"><a href="#상승-논지" data-for="상승-논지">상승 논지</a></li><li class="depth-1"><a href="#하락-논지" data-for="하락-논지">하락 논지</a></li><li class="depth-1"><a href="#이-논지가-틀렸다고-볼-조건" data-for="이-논지가-틀렸다고-볼-조건">이 논지가 틀렸다고 볼 조건</a></li><li class="depth-1"><a href="#확인해-줄-조건" data-for="확인해-줄-조건">확인해 줄 조건</a></li><li class="depth-1"><a href="#앞으로-4주-확인할-일" data-for="앞으로-4주-확인할-일">앞으로 4주 확인할 일</a></li><li class="depth-1"><a href="#수치-점검표-2026-12-24" data-for="수치-점검표-2026-12-24">수치 점검표 (2026-12-24)</a></li><li class="depth-1"><a href="#보조-지표-관찰용--점검표-밖" data-for="보조-지표-관찰용--점검표-밖">보조 지표 (관찰용 — 점검표 밖)</a></li><li class="depth-1"><a href="#최근-13주-주말-기준" data-for="최근-13주-주말-기준">최근 13주 (주말 기준)</a></li><li class="overflow-end"></li></ul></div></div><footer class><p class="hub-footer-brand">📚 리포트 허브 · Daily Research Hub</p><p>© 2026 Healthy World Research · 매일 자동 수집·정리되는 리서치 아카이브 · <a href="https://quartz.jzhao.xyz/">Quartz v4.5.2</a></p><ul></ul></footer></div></div></body><script type="application/javascript">function n(){let t=this.parentElement;t.classList.toggle("is-collapsed");let e=t.getElementsByClassName("callout-content")[0];if(!e)return;let l=t.classList.contains("is-collapsed");e.style.gridTemplateRows=l?"0fr":"1fr"}function c(){let t=document.getElementsByClassName("callout is-collapsible");for(let e of t){let l=e.getElementsByClassName("callout-title")[0],s=e.getElementsByClassName("callout-content")[0];if(!l||!s)continue;l.addEventListener("click",n),window.addCleanup(()=>l.removeEventListener("click",n));let o=e.classList.contains("is-collapsed");s.style.gridTemplateRows=o?"0fr":"1fr"}}document.addEventListener("nav",c);
+</script><script type="module">function f(i,e){if(!i)return;function r(o){o.target===this&&(o.preventDefault(),o.stopPropagation(),e())}function t(o){o.key.startsWith("Esc")&&(o.preventDefault(),e())}i?.addEventListener("click",r),window.addCleanup(()=>i?.removeEventListener("click",r)),document.addEventListener("keydown",t),window.addCleanup(()=>document.removeEventListener("keydown",t))}function y(i){for(;i.firstChild;)i.removeChild(i.firstChild)}var h=class{constructor(e,r){this.container=e;this.content=r;this.setupEventListeners(),this.setupNavigationControls(),this.resetTransform()}isDragging=!1;startPan={x:0,y:0};currentPan={x:0,y:0};scale=1;MIN_SCALE=.5;MAX_SCALE=3;cleanups=[];setupEventListeners(){let e=this.onMouseDown.bind(this),r=this.onMouseMove.bind(this),t=this.onMouseUp.bind(this),o=this.resetTransform.bind(this);this.container.addEventListener("mousedown",e),document.addEventListener("mousemove",r),document.addEventListener("mouseup",t),window.addEventListener("resize",o),this.cleanups.push(()=>this.container.removeEventListener("mousedown",e),()=>document.removeEventListener("mousemove",r),()=>document.removeEventListener("mouseup",t),()=>window.removeEventListener("resize",o))}cleanup(){for(let e of this.cleanups)e()}setupNavigationControls(){let e=document.createElement("div");e.className="mermaid-controls";let r=this.createButton("+",()=>this.zoom(.1)),t=this.createButton("-",()=>this.zoom(-.1)),o=this.createButton("Reset",()=>this.resetTransform());e.appendChild(t),e.appendChild(o),e.appendChild(r),this.container.appendChild(e)}createButton(e,r){let t=document.createElement("button");return t.textContent=e,t.className="mermaid-control-button",t.addEventListener("click",r),window.addCleanup(()=>t.removeEventListener("click",r)),t}onMouseDown(e){e.button===0&&(this.isDragging=!0,this.startPan={x:e.clientX-this.currentPan.x,y:e.clientY-this.currentPan.y},this.container.style.cursor="grabbing")}onMouseMove(e){this.isDragging&&(e.preventDefault(),this.currentPan={x:e.clientX-this.startPan.x,y:e.clientY-this.startPan.y},this.updateTransform())}onMouseUp(){this.isDragging=!1,this.container.style.cursor="grab"}zoom(e){let r=Math.min(Math.max(this.scale+e,this.MIN_SCALE),this.MAX_SCALE),t=this.content.getBoundingClientRect(),o=t.width/2,n=t.height/2,c=r-this.scale;this.currentPan.x-=o*c,this.currentPan.y-=n*c,this.scale=r,this.updateTransform()}updateTransform(){this.content.style.transform=`translate(${this.currentPan.x}px, ${this.currentPan.y}px) scale(${this.scale})`}resetTransform(){this.scale=1;let e=this.content.querySelector("svg");this.currentPan={x:e.getBoundingClientRect().width/2,y:e.getBoundingClientRect().height/2},this.updateTransform()}},C=["--secondary","--tertiary","--gray","--light","--lightgray","--highlight","--dark","--darkgray","--codeFont"],E;document.addEventListener("nav",async()=>{let e=document.querySelector(".center").querySelectorAll("code.mermaid");if(e.length===0)return;E||=await import("https://cdnjs.cloudflare.com/ajax/libs/mermaid/11.4.0/mermaid.esm.min.mjs");let r=E.default,t=new WeakMap;for(let n of e)t.set(n,n.innerText);async function o(){for(let s of e){s.removeAttribute("data-processed");let a=t.get(s);a&&(s.innerHTML=a)}let n=C.reduce((s,a)=>(s[a]=window.getComputedStyle(document.documentElement).getPropertyValue(a),s),{}),c=document.documentElement.getAttribute("saved-theme")==="dark";r.initialize({startOnLoad:!1,securityLevel:"loose",theme:c?"dark":"base",themeVariables:{fontFamily:n["--codeFont"],primaryColor:n["--light"],primaryTextColor:n["--darkgray"],primaryBorderColor:n["--tertiary"],lineColor:n["--darkgray"],secondaryColor:n["--secondary"],tertiaryColor:n["--tertiary"],clusterBkg:n["--light"],edgeLabelBackground:n["--highlight"]}}),await r.run({nodes:e})}await o(),document.addEventListener("themechange",o),window.addCleanup(()=>document.removeEventListener("themechange",o));for(let n=0;n<e.length;n++){let v=function(){let g=l.querySelector("#mermaid-space"),m=l.querySelector(".mermaid-content");if(!m)return;y(m);let w=c.querySelector("svg").cloneNode(!0);m.appendChild(w),l.classList.add("active"),g.style.cursor="grab",u=new h(g,m)},M=function(){l.classList.remove("active"),u?.cleanup(),u=null},c=e[n],s=c.parentElement,a=s.querySelector(".clipboard-button"),d=s.querySelector(".expand-button"),p=window.getComputedStyle(a),L=a.offsetWidth+parseFloat(p.marginLeft||"0")+parseFloat(p.marginRight||"0");d.style.right=`calc(${L}px + 0.3rem)`,s.prepend(d);let l=s.querySelector("#mermaid-container");if(!l)return;let u=null;d.addEventListener("click",v),f(l,M),window.addCleanup(()=>{u?.cleanup(),d.removeEventListener("click",v)})}});
+</script><script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/copy-tex.min.js" type="application/javascript"></script><script src="../postscript.js" type="module"></script></html><script>window.__hubver='2612261720'</script>
