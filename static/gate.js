@@ -70,6 +70,7 @@
   }
 
   var mode = readState();
+  window.hwHubAllowed = function (slug) { return mode !== "general" || allowed(slugRel(slug)); };   // 2027-01-02: 검색 결과에서 관리자 전용 글 빼기(search.inline.ts)
   var css = document.createElement("style");
   css.textContent =
     "html.hwg-lock body>*:not(#hwg){display:none!important}" +
